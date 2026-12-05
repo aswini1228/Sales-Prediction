@@ -1,4 +1,4 @@
-                                                                               SALES PREDICTION 
+                                                                   **            SALES PREDICTION **
 # Superstore Dataset Analysis
 
 ## Project Overview
