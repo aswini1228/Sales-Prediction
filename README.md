@@ -81,3 +81,7 @@ pip install pandas
 ## Conclusion
 
 This project provides practical experience in using Python and Pandas for basic data analysis. It helps understand dataset loading, data exploration, statistical summaries, and column selection.
+ 
+## AUTHOR
+ASWINI S
+BSC CS WITH AI
